@@ -11,74 +11,108 @@
       color-scheme: light;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: #233a30;
-      background: #f6f3eb;
+      background: #f7f5ee;
       font-synthesis: none;
     }
     * { box-sizing: border-box; }
     body { margin: 0; }
     a { color: inherit; }
-    a:focus-visible { outline: 3px solid #be744b; outline-offset: 4px; }
+    a:focus-visible { outline: 3px solid #bc704c; outline-offset: 4px; }
     .hero {
       position: relative;
       overflow: hidden;
-      background: #183c32;
+      padding: 38px 24px 58px;
       color: #f9f6ec;
-      padding: 68px 24px 80px;
+      background: #183c32;
       text-align: center;
     }
     .hero::before, .hero::after {
       position: absolute;
       color: #d6bd82;
       opacity: .7;
-      font-size: 30px;
       content: "✳";
     }
-    .hero::before { top: 38px; left: 12%; }
-    .hero::after { right: 13%; bottom: 40px; font-size: 19px; }
+    .hero::before { top: 72px; left: 10%; font-size: 32px; }
+    .hero::after { right: 12%; bottom: 60px; font-size: 22px; }
+    .topline {
+      max-width: 1160px;
+      margin: 0 auto 62px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #ffffff25;
+      color: #d9e3d8;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
     .eyebrow {
-      margin: 0 0 20px;
+      margin: 0 0 17px;
       color: #e6cc98;
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: .22em;
+      letter-spacing: .2em;
       text-transform: uppercase;
     }
-    h1, h2, .card-title { font-family: Georgia, "Times New Roman", serif; }
-    h1 { margin: 0; font-size: clamp(48px, 8vw, 82px); font-weight: 400; letter-spacing: -.045em; line-height: 1.05; }
-    .hero p:last-child { margin: 18px 0 0; color: #dbe5d9; font-size: 16px; line-height: 1.6; }
-    main { max-width: 1050px; margin: 0 auto; padding: 55px 24px 68px; }
-    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 25px; }
-    .section-heading p { margin: 0 0 8px; color: #a36347; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    h2 { margin: 0; font-size: 32px; font-weight: 400; letter-spacing: -.03em; }
-    .hint { color: #68776c; font-size: 13px; text-align: right; line-height: 1.5; }
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; }
+    h1 { margin: 0; font-size: clamp(52px, 8vw, 88px); letter-spacing: -.05em; line-height: 1; }
+    .intro { margin: 19px 0 0; color: #dbe5d9; font-size: 15px; line-height: 1.6; }
+    .hero-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; margin-top: 30px; }
+    .hero-nav a {
+      padding: 9px 14px;
+      border: 1px solid #ffffff40;
+      border-radius: 30px;
+      color: #eef4ea;
+      font-size: 12px;
+      text-decoration: none;
+    }
+    .hero-nav a:hover { background: #ffffff19; }
+    main { max-width: 1160px; margin: 0 auto; padding: 62px 24px 78px; }
+    .intro-line { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 50px; }
+    .small-label { margin: 0 0 10px; color: #a36347; font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    .intro-line h2 { margin: 0; font-size: clamp(32px, 4vw, 43px); letter-spacing: -.04em; }
+    .hint { max-width: 260px; color: #748075; font-size: 13px; line-height: 1.6; text-align: right; }
+    .collection + .collection { margin-top: 57px; }
+    .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid #dedfd3; }
+    .section-heading h2 { margin: 0; font-size: 27px; letter-spacing: -.025em; }
+    .section-heading p { margin: 0; color: #849087; font-size: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
     .card {
       display: flex;
+      min-width: 0;
       flex-direction: column;
-      min-height: 192px;
-      padding: 24px;
-      border: 1px solid #e8e4d8;
+      overflow: hidden;
+      border: 1px solid #e8e8df;
       border-radius: 12px;
       background: #fffefa;
-      transition: border-color .2s, transform .2s, box-shadow .2s;
+      transition: transform .2s, box-shadow .2s;
     }
-    .card:hover { transform: translateY(-3px); border-color: #c9d4c8; box-shadow: 0 12px 25px #183c320b; }
-    .category { margin: 0 0 15px; color: #a36347; font-size: 10px; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
-    .card-title { margin: 0; font-size: 23px; font-weight: 400; line-height: 1.2; }
-    .detail { margin: 8px 0 19px; color: #718075; font-size: 13px; line-height: 1.5; }
-    .card a { align-self: flex-start; margin-top: auto; color: #315b4a; font-size: 13px; font-weight: 700; text-decoration: none; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 15px 28px #183c3210; }
+    .art { display: grid; height: 190px; place-items: center; overflow: hidden; }
+    .art svg { display: block; width: 100%; height: 100%; }
+    .sage { background: #e7eee2; }
+    .peach { background: #f5e4d7; }
+    .cream { background: #f1e9d8; }
+    .blue { background: #e4eced; }
+    .card-body { display: flex; flex: 1; flex-direction: column; padding: 20px; }
+    .category { margin: 0 0 9px; color: #a36347; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .card h3 { margin: 0; font-size: 22px; line-height: 1.18; letter-spacing: -.025em; }
+    .detail { margin: 8px 0 22px; color: #748075; font-size: 13px; line-height: 1.5; }
+    .card a { align-self: flex-start; margin-top: auto; color: #315b4a; font-size: 12px; font-weight: 700; text-decoration: none; }
     .card a:hover { text-decoration: underline; }
     .card a span { padding-left: 4px; }
-    footer { border-top: 1px solid #e4e1d5; padding: 25px 24px 32px; color: #7b887d; font-size: 12px; text-align: center; }
-    @media (max-width: 600px) {
-      .hero { padding: 60px 24px 68px; }
-      .hero::before { left: 7%; }
-      .hero::after { right: 8%; }
-      main { padding: 42px 18px 50px; }
-      .section-heading { align-items: start; flex-direction: column; gap: 10px; }
+    footer { border-top: 1px solid #e4e5da; padding: 28px 24px 36px; color: #7b887d; font-size: 12px; text-align: center; }
+    @media (max-width: 850px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 480px) {
+      .hero { padding: 26px 18px 48px; }
+      .topline { margin-bottom: 54px; }
+      .hero::before { top: 90px; left: 7%; font-size: 22px; }
+      .hero::after { right: 7%; bottom: 50px; }
+      main { padding: 45px 18px 55px; }
+      .intro-line { align-items: start; flex-direction: column; margin-bottom: 38px; }
       .hint { text-align: left; }
       .grid { grid-template-columns: 1fr; }
-      .card { min-height: 170px; }
+      .art { height: 210px; }
+      .collection + .collection { margin-top: 45px; }
     }
     @media (prefers-reduced-motion: reduce) {
       .card { transition: none; }
@@ -88,70 +122,202 @@
 </head>
 <body>
   <header class="hero">
+    <div class="topline">Une liste pour les fêtes ✳</div>
     <p class="eyebrow">Quelques idées à glisser sous le sapin</p>
     <h1>La liste de Noël</h1>
-    <p>Pour les petits et les grands souhaits.</p>
+    <p class="intro">De quoi cuisiner, bouger et cultiver sa curiosité.</p>
+    <nav class="hero-nav" aria-label="Thèmes de la liste">
+      <a href="#cuisine">Cuisine &amp; gourmandise</a>
+      <a href="#mouvement">En mouvement</a>
+      <a href="#maison">Maison &amp; curiosité</a>
+    </nav>
   </header>
 
   <main>
-    <div class="section-heading">
+    <div class="intro-line">
       <div>
-        <p>La sélection</p>
-        <h2>Les idées cadeaux</h2>
+        <p class="small-label">La sélection</p>
+        <h2>Des idées à offrir</h2>
       </div>
-      <span class="hint">Un clic pour découvrir chaque idée chez le marchand.</span>
+      <span class="hint">Des petits plaisirs aux grands projets, à découvrir chez les marchands.</span>
     </div>
 
-    <!-- Pour modifier la liste, ajouter, modifier ou supprimer un bloc article. -->
-    <section class="grid" aria-label="Idées cadeaux">
-      <article class="card">
-        <p class="category">À plusieurs</p>
-        <h3 class="card-title">Participation vélo cargo</h3>
-        <p class="detail">Vélo cargo électrique longtail · Decathlon</p>
-        <a href="https://www.decathlon.fr/p/velo-cargo-electrique-longtail-e-three-500-bleu-abysse/356181/c246m8931608">Voir chez Decathlon <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="card">
-        <p class="category">À cuisiner</p>
-        <h3 class="card-title">On va s’aimer</h3>
-        <p class="detail">Livre de cuisine · Éloi Spinnler</p>
-        <a href="https://www.fnac.com/a23176333/Eloi-Spinnler-On-va-s-aimer-60-recettes-pour-re-decouvrir-les-aliments-que-tu-detestes">Voir à la Fnac <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="card">
-        <p class="category">À cuisiner</p>
-        <h3 class="card-title">Simple Too</h3>
-        <p class="detail">Livre de cuisine · Yotam Ottolenghi</p>
-        <a href="https://www.fnac.com/a22571686/Yotam-Ottolenghi-Simple-Too">Voir à la Fnac <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="card">
-        <p class="category">À connecter</p>
-        <h3 class="card-title">Dongle Zigbee</h3>
-        <p class="detail">Accessoire domotique</p>
-        <a href="https://amzn.eu/d/0j1qj8ku">Voir sur Amazon <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="card">
-        <p class="category">À lire</p>
-        <h3 class="card-title">Abonnement Epsiloon</h3>
-        <p class="detail">Pour poursuivre l’abonnement</p>
-        <a href="https://www.epsiloon.com/abonnement.html">Voir l’abonnement <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="card">
-        <p class="category">À cuisiner</p>
-        <h3 class="card-title">Plat en fonte</h3>
-        <p class="detail">Plat à four émaillé blanc, liseré bleu</p>
-        <a href="https://empereur.fr/products/2765-plat-a-four-email-blanc-lisere-bleu">Voir chez Maison Empereur <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="card">
-        <p class="category">À bouger</p>
-        <h3 class="card-title">Capteur cardiaque COROS</h3>
-        <p class="detail">COROS HRM</p>
-        <a href="https://www.i-run.fr/electronique/Accessoires-montres-Bracelets_c1069/COROS_m313/COROS-Capteur-de-frequence-cardiaque_COROS_fiche_134725.html">Voir chez i-Run <span aria-hidden="true">↗</span></a>
-      </article>
-      <article class="card">
-        <p class="category">À cuisiner</p>
-        <h3 class="card-title">Billot en teck</h3>
-        <p class="detail">45 × 30 cm</p>
-        <a href="https://empereur.fr/products/9226-billot-en-teck?variant=59069852877148">Voir chez Maison Empereur <span aria-hidden="true">↗</span></a>
-      </article>
+    <!-- Pour modifier la liste, ajouter, modifier ou supprimer un bloc article dans le thème souhaité. -->
+    <section class="collection" id="cuisine" aria-labelledby="titre-cuisine">
+      <div class="section-heading">
+        <h2 id="titre-cuisine">Cuisine &amp; gourmandise</h2>
+        <p>Pour les tablées inspirées</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="art peach" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="158" rx="72" ry="9" fill="#d8b8a4" opacity=".45"/>
+              <path d="M92 37 170 29l19 14-1 103-78 10-18-13z" fill="#bd604d"/>
+              <path d="m99 38 71-7v107l-71 8z" fill="#e88e73"/>
+              <path d="m92 37 7 1v108l-7-3z" fill="#9d5144"/>
+              <circle cx="136" cy="91" r="26" fill="#f3d9b8"/>
+              <path d="M119 93c7-15 17-17 33-9-2 16-14 23-25 16" stroke="#688063" stroke-width="4" stroke-linecap="round"/>
+              <path d="m117 55 38-4M117 62l29-3" stroke="#fff4e5" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">Livre de cuisine</p>
+            <h3>On va s’aimer</h3>
+            <p class="detail">Éloi Spinnler</p>
+            <a href="https://www.fnac.com/a23176333/Eloi-Spinnler-On-va-s-aimer-60-recettes-pour-re-decouvrir-les-aliments-que-tu-detestes">Voir à la Fnac <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art sage" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="158" rx="72" ry="9" fill="#a8b9a2" opacity=".4"/>
+              <path d="m91 40 77-11 20 12v105l-76 10-21-13z" fill="#8eaa87"/>
+              <path d="m98 40 70-10v108l-70 9z" fill="#f8f2d9"/>
+              <path d="m91 40 7 0v107l-7-4z" fill="#6e896e"/>
+              <circle cx="133" cy="91" r="27" fill="#df9c6e"/>
+              <circle cx="133" cy="91" r="18" fill="#f7edd1"/>
+              <path d="M119 94c10-15 21-14 29-6M125 99c5-5 10-5 16-3" stroke="#6b8c67" stroke-width="3" stroke-linecap="round"/>
+              <path d="m116 54 38-5M116 61l24-3" stroke="#54745c" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">Livre de cuisine</p>
+            <h3>Simple Too</h3>
+            <p class="detail">Yotam Ottolenghi</p>
+            <a href="https://www.fnac.com/a22571686/Yotam-Ottolenghi-Simple-Too">Voir à la Fnac <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art blue" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="151" rx="86" ry="10" fill="#9db2b4" opacity=".35"/>
+              <path d="M56 77c-14-2-19 4-16 13s13 11 22 9M224 77c14-2 19 4 16 13s-13 11-22 9" stroke="#587887" stroke-width="7" stroke-linecap="round"/>
+              <path d="M58 78h164l-10 55c-2 9-10 15-19 15H87c-9 0-17-6-19-15z" fill="#f9f8ee" stroke="#587887" stroke-width="4"/>
+              <ellipse cx="140" cy="78" rx="82" ry="21" fill="#fffdf3" stroke="#587887" stroke-width="4"/>
+              <ellipse cx="140" cy="78" rx="65" ry="13" fill="#d6e1d8"/>
+              <path d="M105 78c10-9 20-9 29 0s19 9 29 0 19-9 29 0" stroke="#91a994" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">Pour la cuisine</p>
+            <h3>Plat en fonte</h3>
+            <p class="detail">Émaillé blanc, liseré bleu</p>
+            <a href="https://empereur.fr/products/2765-plat-a-four-email-blanc-lisere-bleu">Voir chez Maison Empereur <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art cream" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="159" rx="83" ry="9" fill="#b9a27e" opacity=".3"/>
+              <path d="M68 55c0-7 6-13 13-13h118c7 0 13 6 13 13v81c0 7-6 13-13 13H81c-7 0-13-6-13-13z" fill="#c69767"/>
+              <path d="M68 132h144v10c0 7-6 13-13 13H81c-7 0-13-6-13-13z" fill="#a77950"/>
+              <rect x="75" y="49" width="130" height="84" rx="7" stroke="#e5c398" stroke-width="2"/>
+              <path d="M101 55c-9 23 10 43 2 70M129 53c7 21-7 45 1 74M158 53c-7 25 8 50-2 75M180 54c7 22-4 44 2 70" stroke="#a77950" stroke-width="2" opacity=".55"/>
+              <circle cx="191" cy="62" r="4" fill="#f1e9d8"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">Pour la cuisine</p>
+            <h3>Billot en teck</h3>
+            <p class="detail">45 × 30 cm</p>
+            <a href="https://empereur.fr/products/9226-billot-en-teck?variant=59069852877148">Voir chez Maison Empereur <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="collection" id="mouvement" aria-labelledby="titre-mouvement">
+      <div class="section-heading">
+        <h2 id="titre-mouvement">En mouvement</h2>
+        <p>Pour prendre le grand air</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="art blue" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="157" rx="107" ry="8" fill="#a8babc" opacity=".35"/>
+              <circle cx="64" cy="129" r="28" stroke="#354d50" stroke-width="5"/>
+              <circle cx="218" cy="129" r="28" stroke="#354d50" stroke-width="5"/>
+              <path d="m64 129 39-50 26 50H64l31-31h73l50 31-23-73h-18M103 79l-9-15H79M192 52h18" stroke="#527c83" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M81 63h25M52 93h52M53 93l-7 12M104 93l7 12" stroke="#354d50" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="129" cy="129" r="7" fill="#354d50"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">Un grand projet</p>
+            <h3>Participation vélo cargo</h3>
+            <p class="detail">Vélo cargo électrique longtail · Decathlon</p>
+            <a href="https://www.decathlon.fr/p/velo-cargo-electrique-longtail-e-three-500-bleu-abysse/356181/c246m8931608">Voir chez Decathlon <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art sage" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="151" rx="76" ry="9" fill="#a8b9a2" opacity=".4"/>
+              <path d="M75 91c0-28 29-49 65-49s65 21 65 49-29 49-65 49-65-21-65-49Z" stroke="#344c42" stroke-width="16"/>
+              <path d="M82 89c1-21 25-37 58-37s57 16 58 37" stroke="#697f6c" stroke-width="3" stroke-linecap="round"/>
+              <rect x="112" y="63" width="56" height="56" rx="18" fill="#273c35"/>
+              <path d="M124 92h7l4-9 7 18 5-11h9" stroke="#d8e6d3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">Sport</p>
+            <h3>Capteur cardiaque COROS</h3>
+            <p class="detail">COROS HRM</p>
+            <a href="https://www.i-run.fr/electronique/Accessoires-montres-Bracelets_c1069/COROS_m313/COROS-Capteur-de-frequence-cardiaque_COROS_fiche_134725.html">Voir chez i-Run <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="collection" id="maison" aria-labelledby="titre-maison">
+      <div class="section-heading">
+        <h2 id="titre-maison">Maison &amp; curiosité</h2>
+        <p>Pour explorer et connecter</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="art cream" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="153" rx="80" ry="9" fill="#b9a27e" opacity=".3"/>
+              <path d="M67 83h105c12 0 21 9 21 21s-9 21-21 21H67z" fill="#f9f8f0" stroke="#5b7168" stroke-width="3"/>
+              <path d="M193 91h28v26h-28z" fill="#9ba8a1" stroke="#5b7168" stroke-width="3"/>
+              <path d="M203 97v5M213 97v5" stroke="#5b7168" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="89" cy="104" r="5" fill="#85a58b"/>
+              <path d="M111 104h51M111 113h35" stroke="#c5d2c7" stroke-width="3" stroke-linecap="round"/>
+              <path d="M130 67c8-8 20-8 28 0M123 59c12-12 30-12 42 0" stroke="#83a089" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">Maison connectée</p>
+            <h3>Dongle Zigbee</h3>
+            <p class="detail">Accessoire domotique</p>
+            <a href="https://amzn.eu/d/0j1qj8ku">Voir sur Amazon <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="art peach" aria-hidden="true">
+            <svg viewBox="0 0 280 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="140" cy="157" rx="72" ry="9" fill="#d8b8a4" opacity=".45"/>
+              <path d="m92 37 78-8 19 14-1 103-78 10-18-13z" fill="#9b624e"/>
+              <path d="m99 38 71-7v107l-71 8z" fill="#f7e5c7"/>
+              <path d="m92 37 7 1v108l-7-3z" fill="#b3775c"/>
+              <circle cx="135" cy="95" r="27" fill="#738f85"/>
+              <circle cx="135" cy="95" r="16" fill="#e9b38e"/>
+              <circle cx="153" cy="75" r="5" fill="#db916b"/>
+              <path d="m114 55 40-4M114 62l30-3" stroke="#9b624e" stroke-width="3" stroke-linecap="round"/>
+              <path d="M116 126h36" stroke="#c5a789" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <p class="category">À lire</p>
+            <h3>Abonnement Epsiloon</h3>
+            <p class="detail">Pour poursuivre l’abonnement</p>
+            <a href="https://www.epsiloon.com/abonnement.html">Voir l’abonnement <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
   <footer>Une petite liste d’idées pour les fêtes ✳</footer>
